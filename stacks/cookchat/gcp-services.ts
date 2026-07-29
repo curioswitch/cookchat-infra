@@ -8,6 +8,8 @@ export interface GcpServicesConfig {
 export class GcpServices extends Construct {
   public readonly apiKeys: ProjectService;
   public readonly cloudTasks: ProjectService;
+  public readonly firebaseRules: ProjectService;
+  public readonly firebaseStorage: ProjectService;
 
   constructor(scope: Construct, config: GcpServicesConfig) {
     super(scope, "gcp-services");
@@ -25,6 +27,16 @@ export class GcpServices extends Construct {
     this.cloudTasks = new ProjectService(this, "cloud-tasks", {
       project: config.project,
       service: "cloudtasks.googleapis.com",
+    });
+
+    this.firebaseRules = new ProjectService(this, "firebase-rules", {
+      project: config.project,
+      service: "firebaserules.googleapis.com",
+    });
+
+    this.firebaseStorage = new ProjectService(this, "firebase-storage", {
+      project: config.project,
+      service: "firebasestorage.googleapis.com",
     });
 
     new ProjectService(this, "generativelanguage", {

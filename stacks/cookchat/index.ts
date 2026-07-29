@@ -59,6 +59,7 @@ export class CookchatStack extends TerraformStack {
 
     const storage = new Storage(this, {
       curiostack,
+      gcpServices,
     });
 
     new Apps(this, {
