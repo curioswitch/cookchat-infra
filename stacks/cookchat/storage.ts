@@ -37,6 +37,7 @@ export class Storage extends Construct {
       {
         bucketId: this.files.name,
         dependsOn: [config.gcpServices.firebaseStorage],
+        provider: config.curiostack.config.googleBeta,
       },
     );
 
