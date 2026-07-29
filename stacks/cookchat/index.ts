@@ -1,5 +1,4 @@
 import { GoogleProvider } from "@cdktn/provider-google/lib/provider/index.js";
-import { GoogleFirebaseHostingCustomDomain } from "@cdktn/provider-google-beta/lib/google-firebase-hosting-custom-domain/index.js";
 import { GoogleBetaProvider } from "@cdktn/provider-google-beta/lib/provider/index.js";
 import { CurioStack, CurioStackHosting } from "@curioswitch/cdktn-constructs";
 import { GcsBackend, TerraformStack } from "cdktn";
@@ -10,6 +9,7 @@ import { Database } from "./database.js";
 import { Dns } from "./dns.js";
 import { GcpServices } from "./gcp-services.js";
 import { Identity } from "./identity.js";
+import { Landing } from "./landing.js";
 import { Storage } from "./storage.js";
 
 export interface CookchatConfig {
@@ -75,10 +75,9 @@ export class CookchatStack extends TerraformStack {
       curiostack,
     });
 
-    new GoogleFirebaseHostingCustomDomain(this, "old-custom-domain", {
-      siteId: config.project,
-      customDomain: "alpha.cookchat.curioswitch.org",
-      provider: googleBeta,
+    new Landing(this, {
+      curiostack,
+      googleBeta,
     });
 
     new Dns(this, {

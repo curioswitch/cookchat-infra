@@ -72,6 +72,13 @@ export class Dns extends Construct {
         ttl: 300,
         rrdatas: ["2ns-OGpsxyD-9saUdwFNq9AKsF7ImNp1pRCtup5sNPs"],
       });
+      new DnsRecordSet(this, "about-firebase-cname", {
+        managedZone: zone.name,
+        name: `about.${zone.dnsName}`,
+        type: "CNAME",
+        ttl: 300,
+        rrdatas: ["cookchat-dev-landing.web.app."],
+      });
     }
   }
 }
