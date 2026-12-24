@@ -75,7 +75,7 @@
 
     "@colors/colors": ["@colors/colors@1.5.0", "", {}, "sha512-ooWCrlZP11i8GImSjTHYHLkvFDP48nS4+204nGb1RiX/WXYHmJA2III9/e2DWVabCESdW7hBAEzHRqUn9OUVvQ=="],
 
-    "@curioswitch/cdktn-constructs": ["@curioswitch/cdktn-constructs@github:curioswitch/cdktn-constructs#d83be21", { "peerDependencies": { "@cdktn/provider-github": "^19.0.0", "@cdktn/provider-google": "^23.0.0", "@cdktn/provider-google-beta": "^23.0.0", "@cdktn/provider-random": "^13.0.0 || ^16.0.0", "cdktn": "^0.25.0", "constructs": "^10.8.1" } }, "curioswitch-cdktn-constructs-d83be21", "sha512-nGDMtIL8FtVk9d1CMLKWmKaYnHHY/P3i2WL0GPbICaGExGNvJKlA4I+DnGoHT0rZjFVA0Yc15HWrePQ+XiJGaA=="],
+    "@curioswitch/cdktn-constructs": ["@curioswitch/cdktn-constructs@github:curioswitch/cdktn-constructs#5619a7e", { "peerDependencies": { "@cdktn/provider-github": "^19.0.0", "@cdktn/provider-google": "^23.0.0", "@cdktn/provider-google-beta": "^23.0.0", "@cdktn/provider-random": "^13.0.0 || ^16.0.0", "cdktn": "^0.25.0", "constructs": "^10.8.1" } }, "curioswitch-cdktn-constructs-5619a7e", "sha512-ViuF/od5JbnUT8+mobvYSyxX7ELnbY1svq7FoQFPP9ORV9MxX0WpO3uqUfP2JDDNIo7+FpwTPKxnDwys/U+WOw=="],
 
     "@inquirer/ansi": ["@inquirer/ansi@1.0.2", "", {}, "sha512-S8qNSZiYzFd0wAcyG5AXCvUHC5Sr7xpZ9wZ2py9XR88jUz8wooStVx5M6dRzczbBWjic9NP7+rY0Xi7qqK/aMQ=="],
 
