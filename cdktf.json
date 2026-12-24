@@ -1,6 +1,10 @@
 {
   "language": "typescript",
   "app": "bun run main.ts",
+  "targetVersions": {
+    "opentofu": ">=1.11.0"
+  },
   "projectId": "unknown",
-  "sendCrashReports": "false"
+  "sendCrashReports": "false",
+  "sendUsageTelemetry": true
 }
