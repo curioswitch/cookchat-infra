@@ -93,6 +93,7 @@ export class Apps extends Construct {
       {
         secret: geminiApiKeySecret.id,
         secretDataWo: geminiApiKey.keyString,
+        secretDataWoVersion: "1",
       },
     );
 
@@ -116,6 +117,7 @@ export class Apps extends Construct {
       {
         secret: openaiAPIKeySecret.id,
         secretDataWo: openaiAPIKey.plaintext,
+        secretDataWoVersion: "1",
       },
     );
 
